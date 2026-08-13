@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Events - OnamFest 2024</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        .warm-shadow {
+            box-shadow: 0 4px 20px -2px rgba(46, 125, 50, 0.05), 0 0 3px rgba(46, 125, 50, 0.02);
+        }
+        .bg-noise {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .hidden{
+            margin-right:400px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#30312e",
+                        "on-primary-fixed-variant": "#693c00",
+                        "surface-container": "#efeeea",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ffb870",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f5f3ef",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed": "#ffdcbe",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#dbc2ad",
+                        "secondary-fixed-dim": "#fabd00",
+                        "tertiary-container": "#72c36f",
+                        "primary-fixed-dim": "#ffb870",
+                        "on-tertiary-container": "#004f11",
+                        "surface-container-highest": "#e4e2de",
+                        "surface-dim": "#dbdad6",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "surface-variant": "#e4e2de",
+                        "primary-container": "#ff9800",
+                        "secondary-fixed": "#ffdf9e",
+                        "surface": "#fbf9f5",
+                        "secondary": "#785900",
+                        "background": "#fbf9f5",
+                        "on-secondary-fixed": "#261a00",
+                        "surface-bright": "#fbf9f5",
+                        "primary": "#8b5000",
+                        "on-surface": "#1b1c1a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#6c5000",
+                        "on-primary-container": "#653900",
+                        "surface-tint": "#8b5000",
+                        "outline": "#887361",
+                        "secondary-container": "#fdc003",
+                        "on-background": "#1b1c1a",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f2f0ed",
+                        "surface-container-high": "#eae8e4",
+                        "on-primary-fixed": "#2c1600",
+                        "on-surface-variant": "#554434",
+                        "on-tertiary-fixed": "#002204",
+                        "tertiary-fixed": "#a3f69c",
+                        "tertiary": "#1b6d24"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "xl": "80px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "title-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "700" }],
+                        "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Decorative Floral Motif Background (Subtle) -->
+<div class="fixed top-0 right-0 w-full h-full pointer-events-none z-[-1] opacity-20" style="background-image: radial-gradient(circle at top right, var(--tw-colors-primary-fixed-dim) 0%, transparent 50%), radial-gradient(circle at bottom left, var(--tw-colors-secondary-fixed) 0%, transparent 40%);"></div>
+<!-- TopNavBar -->
+<header class="bg-transparent docked full-width top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto h-20 transition-all duration-300 ease-in-out">
+<a class="font-display-lg text-title-lg font-bold text-primary" href="#">OnamFest 2026</a>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 transition-colors hover:opacity-80 transition-opacity" href="#">Events</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Traditions</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Gallery</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">About Us</a>
+</nav>
+
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto py-lg md:py-xl relative z-10">
+<!-- Hero Section for Events -->
+<section class="text-center mb-xl relative">
+<h1 class="font-headline-lg-mobile md:font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-sm">Festival Schedule</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Immerse yourself in the vibrant spirit of Onam. Join us for a grand celebration of heritage, art, and community.
+            </p>
+</section>
+<!-- Floral Divider -->
+<div class="flex justify-center items-center gap-sm mb-xl opacity-60">
+<div class="h-[1px] w-16 bg-gradient-to-r from-transparent to-primary"></div>
+<span class="material-symbols-outlined text-primary text-xl">local_florist</span>
+<div class="h-[1px] w-16 bg-gradient-to-l from-transparent to-primary"></div>
+</div>
+<!-- Events Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Event Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md warm-shadow flex flex-col h-full bg-noise hover:border-primary transition-colors group">
+<div class="h-48 rounded-lg overflow-hidden mb-md relative">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant, cinematic photograph of the Athachamayam procession in Kerala, India. Featuring elaborately decorated elephants, traditional percussionists (Chenda melam) in white mundus with gold borders, and performers in colourful folk art costumes. The scene is sunlit, capturing the dynamic energy, dust, and festive mood of a large crowd celebrating. Warm color palette with dominant golds, whites, and vibrant reds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcpF78JeBqvt9zI7N0ynGvIsNJX6OK0WJf2LXkzeSg7oxzojhWLTJddcGhkelogCmFGGTqSqY6ChfuJ6gOeRVbit_W5eRK4_DjGRZAl45ihmcWRT51cjYuIqzXU2sWMsR5aX3dLfxZfNDC4bMc9EIpC7ZxzagPuK6jTI7IdPV-rDm2jdM6OYbFjgT97fV4K5M9qKLMqkSc73kGn8iirW0EJer14kFWSE6RR9ckhBCA-STMgxJMGJiz"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant font-label-sm text-label-sm text-primary flex items-center gap-xs">
+
+                    </div>
+</div>
+<div class="flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-xs">
+
+
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Athachamayam</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-md">
+                        The grand royal procession marking the beginning of Onam celebrations, featuring majestic elephants, folk art forms, and rhythmic percussion.
+                    </p>
+
+</button>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md warm-shadow flex flex-col h-full bg-noise hover:border-primary transition-colors group">
+<div class="h-48 rounded-lg overflow-hidden mb-md relative">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" data-alt="A striking, high-contrast image of performers dressed for Pulikali (Tiger Dance) in Kerala. Large men with bodies elaborately painted as bright yellow, orange, and black tigers, complete with tiger masks. They are captured mid-dance, with expressive, fierce postures. The lighting is dramatic, highlighting the vibrant body paint against a slightly blurred festive background. High-energy, colorful, and culturally rich." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhFDzJeMBbJB7w8KnN-FdWhpKpum_4Gyv1hjgLxhQ2NTOx4jynPCxKSfKvnmnvuGhIkEhLqvlGgvH7WXf0HVcQ5m34ttSSZ_xa8YAYnaFWh_qsXoBkegOBly__VJsm4Xvk2vvRRwVJHYir6W__BRfawXFKOJUmGa2ewVNaEwvPPfPhCdG6r0mC6CEo3jW71BKxSsdrDLodiLY9ObVlsGVUPV_OJhEkuj1ilIRRUGvWTa3h9jLFMu2E"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant font-label-sm text-label-sm text-primary flex items-center gap-xs">
+
+                    </div>
+</div>
+<div class="flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-xs">
+
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Pulikali</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-md">
+                        Experience the thrilling 'Tiger Dance', a vibrant and energetic street performance by trained artists painted in bold tiger stripes.
+                    </p>
+
+</button>
+</div>
+</div>
+<!-- Event Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md warm-shadow flex flex-col h-full bg-noise hover:border-primary transition-colors group">
+<div class="h-48 rounded-lg overflow-hidden mb-md relative">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" data-alt="A wide, dynamic shot of a Vallam Kali (Snake Boat Race) on the tranquil backwaters of Kerala. Long, sleek wooden boats packed with rowers in synchronized motion, oars splashing water energetically. The water reflects the bright blue sky and lush green palm trees on the banks. The scene conveys intense competition, teamwork, and traditional grandeur. Bright, natural daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcI5RcJomSDnV3TCrP9Prx_IBZMnORNKapeHOWKkal4A_QBFavXyXuDH8w066YWbfh-SMPqUSABKjzadEMkuPYNIMo08TT2Q0MxA96B6IfDOwbKGYWyTbyBKXmt26ILZL1QgnrsdDjnOt9LgsPWteRpWI0DQcpn30-a4GS7wB5C4TT06y4Ivnng6Uw83jdghpJ3qAjBnDZXuSXjg6B507nvvG5_R3F-3aopnlfFitpn9H5H5grkGNV"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant font-label-sm text-label-sm text-primary flex items-center gap-xs">
+
+                    </div>
+</div>
+<div class="flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-xs">
+
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Vallam Kali</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-md">
+                        Witness the adrenaline-pumping Snake Boat Race on the backwaters, a spectacular display of synchronized rowing and teamwork.
+                    </p>
+
+</button>
+</div>
+</div>
+<!-- Event Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md warm-shadow flex flex-col h-full bg-noise hover:border-primary transition-colors group">
+<div class="h-48 rounded-lg overflow-hidden mb-md relative">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" data-alt="A close-up, beautifully lit image of an intricate Pookalam (floral carpet). Features concentric geometric patterns made entirely of fresh flower petals in vibrant shades of marigold orange, mustard yellow, white jasmine, and deep red roses, set on a dark, polished floor. Soft, warm ambient lighting highlights the texture of the petals, evoking a sense of festive abundance and meticulous artistry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMKf98qhh5jPaLBpXKLE-sgpz9jM_fMQJRKUlYTwgWsDWfc7_rLJPiPDAFJE_wvbon1a-lhiZGAR1gaIbwIL5I0FmQXMpx_aq_fN41Eft4KiklUAofhZDQypgRpk0shBB4FDlgDsdkAZlruT9A7e3UnvVwuQ7N1o-cm9u8UXX1Xlh7z8o8A7NiCf_osBqUnb3yvOwmwbZjEm2WuwHp1-2IBlTaub2O-Bnc1cAsGZWwluDeLPS0jyhu"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant font-label-sm text-label-sm text-primary flex items-center gap-xs">
+
+                    </div>
+</div>
+<div class="flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-xs">
+
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Pookalam Showcase</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-md">
+                        Stroll through magnificent floral carpets designed by artisans, celebrating the artistry and colors of the season.
+                    </p>
+
+</button>
+</div>
+</div>
+<!-- Event Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md warm-shadow flex flex-col h-full bg-noise hover:border-primary transition-colors group md:col-span-2 lg:col-span-2">
+<div class="flex flex-col md:flex-row gap-md h-full">
+<div class="md:w-1/2 h-48 md:h-auto rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" data-alt="A grand, festive feast laid out on a large, fresh green banana leaf. The Onasadya features over 20 different traditional vegetarian dishes, beautifully arranged. Mounds of white rice surrounded by colorful curries, pickles, and payasam (dessert). The setting is warm and inviting, suggesting a communal dining experience in a traditional Kerala home setting. High-quality culinary photography emphasizing rich textures and colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmNOWcAMDA8vVNvJZzav50ZAfkNTYcg0wYWTt0UBxstPoEMSWk-9SdXxrjnxnvpL-TzJRmJYWGAmhas2Yy_lh7gvyYGuJDM_dB1s8RfZ_o7aRRKSmyBOvJloKpF0F73DmyPyoMmC5wNO463q8J4H4jPfYuUueQ2NkBSE7MW_9wd0f1dJgwvMmgeFptiV5VTi5ajGYRibjAcyCusZq6MioRN4-yep6-t22d0_Tase7B4jyG27prpEHy"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full border border-outline-variant font-label-sm text-label-sm text-primary flex items-center gap-xs">
+
+                        </div>
+</div>
+<div class="md:w-1/2 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-xs">
+
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm group-hover:text-primary transition-colors">Grand Onasadya</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">
+                            The pinnacle of Onam celebrations. Join us for a massive, traditional vegetarian feast served on a banana leaf, featuring over 26 authentic delicacies prepared by master chefs. A communal dining experience not to be missed.
+                        </p>
+<div class="mt-auto flex items-center gap-4">
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+
+</body></html>
